@@ -8,9 +8,9 @@ date: 2020-09-12 00:01:00 +0800
     <h2>Political Opinions</h2>
     <hr />
     <p>
-       <a href="politicsgeneral.html">General Ideas</a>
+       <a style="color: inherit;" href="politicsgeneral.html">General Ideas</a>
     </p>
     <p>
-       <a href="politicschina.html">About China</a>(unfinished)
+       <a style="color: inherit;" href="politicschina.html">About China</a>
     </p>
 </div>
